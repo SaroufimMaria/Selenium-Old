@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="Full Sanity Testing" parallel="tests" thread-count="2">
+    <parameter name="environment" value="prod"/>
+    <parameter name="browser" value="chrome"/>
+    <parameter name="headless" value="false"/>
+    <parameter name="maximizedWindow" value="true"/>
+    <parameter name="implicitWait" value="500"/>
+    <parameter name="explicitWait" value="60"/>
+
+    <!--    Slow ADMIN FULL SANITY    -->
+    <test name="Slow Admin Sanity Tests">
+        <parameter name="cucumber.filter.tags" value="@admin and @sanity and @adminSanitySlow"/>
+        <classes>
+            <class name="runners.RunCucumberTest"/>
+        </classes>
+    </test>
+
+    <!--    Fast ADMIN FULL SANITY    -->
+    <test name="Fast Admin Sanity Tests">
+        <parameter name="cucumber.filter.tags" value="@admin and @sanity and not @adminSanitySlow"/>
+        <classes>
+            <class name="runners.RunCucumberTest"/>
+        </classes>
+    </test>
+
+    <!--    SUBSCRIBER FULL SANITY    -->
+    <test name="Subscriber Sanity Tests">
+        <parameter name="cucumber.filter.tags" value="@subscriber and @sanity"/>
+        <classes>
+            <class name="runners.RunCucumberTest"/>
+        </classes>
+    </test>
+
+<!--    &lt;!&ndash;   Responder FULL SANITY    &ndash;&gt;-->
+    <test name="Responder Sanity Tests">
+        <parameter name="cucumber.filter.tags" value="@responder and @sanity"/>
+        <classes>
+            <class name="runners.RunCucumberTest"/>
+        </classes>
+    </test>
+
+</suite>

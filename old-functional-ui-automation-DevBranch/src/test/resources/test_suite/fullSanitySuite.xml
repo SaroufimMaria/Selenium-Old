@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="Full Sanity Testing" parallel="tests" thread-count="2">
+    <parameter name="environment" value="web-qa"/>
+    <parameter name="browser" value="chrome"/>
+    <parameter name="headless" value="false"/>
+    <parameter name="maximizedWindow" value="true"/>
+    <parameter name="implicitWait" value="500"/>
+    <parameter name="explicitWait" value="60"/>
+
+    <!--    ADMIN FULL SANITY    -->
+    <test name="Admin Login Sanity Tests">
+        <parameter name="cucumber.filter.tags" value="@adminLogin and @sanity"/>
+        <classes>
+            <class name="runners.RunCucumberTest"/>
+        </classes>
+    </test>
+    <test name="Admin Subscriptions Sanity Tests">
+        <parameter name="cucumber.filter.tags" value="@adminSubscriptions and @sanity"/>
+        <classes>
+            <class name="runners.RunCucumberTest"/>
+        </classes>
+    </test>
+    <test name="Admin Surveys Sanity Tests">
+        <parameter name="cucumber.filter.tags" value="@adminSurveys and @sanity"/>
+        <classes>
+            <class name="runners.RunCucumberTest"/>
+        </classes>
+    </test>
+    <test name="Admin Users Sanity Tests">
+        <parameter name="cucumber.filter.tags" value="@adminUsers and @sanity"/>
+        <classes>
+            <class name="runners.RunCucumberTest"/>
+        </classes>
+    </test>
+    <test name="Admin APT Sanity Tests">
+        <parameter name="cucumber.filter.tags" value="@adminAPT and @sanity"/>
+        <classes>
+            <class name="runners.RunCucumberTest"/>
+        </classes>
+    </test>
+    <test name="Admin Crowds Sanity Tests">
+        <parameter name="cucumber.filter.tags" value="@adminCrowds and @sanity"/>
+        <classes>
+            <class name="runners.RunCucumberTest"/>
+        </classes>
+    </test>
+    <test name="Admin Contracts Sanity Tests">
+        <parameter name="cucumber.filter.tags" value="@adminContracts and @sanity"/>
+        <classes>
+            <class name="runners.RunCucumberTest"/>
+        </classes>
+    </test>
+    <test name="Admin Payments Sanity Tests">
+        <parameter name="cucumber.filter.tags" value="@adminPayments and @sanity"/>
+        <classes>
+            <class name="runners.RunCucumberTest"/>
+        </classes>
+    </test>
+    <test name="Admin Registration Review Sanity Tests">
+        <parameter name="cucumber.filter.tags" value="@adminRegistrationReview and @sanity"/>
+        <classes>
+            <class name="runners.RunCucumberTest"/>
+        </classes>
+    </test>
+    <test name="Admin Question Templates Sanity Tests">
+        <parameter name="cucumber.filter.tags" value="@adminQuestionTemplates and @sanity"/>
+        <classes>
+            <class name="runners.RunCucumberTest"/>
+        </classes>
+    </test>
+    <test name="Admin Self Service Qual Projects Sanity Tests">
+        <parameter name="cucumber.filter.tags" value="@adminSelfServiceQualProjects and @sanity"/>
+        <classes>
+            <class name="runners.RunCucumberTest"/>
+        </classes>
+    </test>
+    <test name="Admin Markets Sanity Tests">
+        <parameter name="cucumber.filter.tags" value="@adminMarkets and @sanity"/>
+        <classes>
+            <class name="runners.RunCucumberTest"/>
+        </classes>
+    </test>
+    <test name="Admin Universal Panel Attributes Sanity Tests">
+        <parameter name="cucumber.filter.tags" value="@adminUniversalPanelAttributes and @sanity"/>
+        <classes>
+            <class name="runners.RunCucumberTest"/>
+        </classes>
+    </test>
+<!--    Disabled scenarios because they're written terribly... -->
+<!--    <test name="Admin Survey Reports Sanity Tests">-->
+<!--        <parameter name="cucumber.filter.tags" value="@adminSurveyReports and @sanity"/>-->
+<!--        <classes>-->
+<!--            <class name="runners.RunCucumberTest"/>-->
+<!--        </classes>-->
+<!--    </test>-->
+    <test name="Admin Countries Sanity Tests">
+        <parameter name="cucumber.filter.tags" value="@adminCountries and @sanity"/>
+        <classes>
+            <class name="runners.RunCucumberTest"/>
+        </classes>
+    </test>
+    <test name="Admin Custom Emails Sanity Tests">
+        <parameter name="cucumber.filter.tags" value="@adminCustomEmails and @sanity"/>
+        <classes>
+            <class name="runners.RunCucumberTest"/>
+        </classes>
+    </test>
+    <test name="Admin Communication Opt-Outs Sanity Tests">
+        <parameter name="cucumber.filter.tags" value="@adminCommunicationOptOuts and @sanity"/>
+        <classes>
+            <class name="runners.RunCucumberTest"/>
+        </classes>
+    </test>
+    <test name="Admin Question Template Categories Sanity Tests">
+        <parameter name="cucumber.filter.tags" value="@adminQuestionTemplateCategories and @sanity"/>
+        <classes>
+            <class name="runners.RunCucumberTest"/>
+        </classes>
+    </test>
+    <test name="Admin Referral Types Sanity Tests">
+        <parameter name="cucumber.filter.tags" value="@adminReferralTypes and @sanity"/>
+        <classes>
+            <class name="runners.RunCucumberTest"/>
+        </classes>
+    </test>
+    <test name="Admin User Providers Sanity Tests">
+        <parameter name="cucumber.filter.tags" value="@adminUserProviders and @sanity"/>
+        <classes>
+            <class name="runners.RunCucumberTest"/>
+        </classes>
+    </test>
+    <test name="Admin Pre-Validate Lists Sanity Tests">
+        <parameter name="cucumber.filter.tags" value="@adminPrevalidatedLists and @sanity"/>
+        <classes>
+            <class name="runners.RunCucumberTest"/>
+        </classes>
+    </test>
+    <test name="Admin Video Uploader Sanity Tests">
+        <parameter name="cucumber.filter.tags" value="@adminVideoUploader and @sanity"/>
+        <classes>
+            <class name="runners.RunCucumberTest"/>
+        </classes>
+    </test>
+    <test name="Admin Bulk User Imports Sanity Tests">
+        <parameter name="cucumber.filter.tags" value="@adminBulkUserImports and @sanity"/>
+        <classes>
+            <class name="runners.RunCucumberTest"/>
+        </classes>
+    </test>
+    <test name="Admin User Import Vendors Sanity Tests">
+        <parameter name="cucumber.filter.tags" value="@adminUserImportVendors and @sanity"/>
+        <classes>
+            <class name="runners.RunCucumberTest"/>
+        </classes>
+    </test>
+    <test name="Admin PPTX Standard Sanity Tests">
+        <parameter name="cucumber.filter.tags" value="@adminPPTXStandard and @sanity"/>
+        <classes>
+            <class name="runners.RunCucumberTest"/>
+        </classes>
+    </test>
+    <test name="Admin PPTX SightX Survey Sanity Tests">
+        <parameter name="cucumber.filter.tags" value="@adminPPTXSightXSurvey and @sanity"/>
+        <classes>
+            <class name="runners.RunCucumberTest"/>
+        </classes>
+    </test>
+    <test name="Admin PPTX MicroTracker Survey Sanity Tests">
+        <parameter name="cucumber.filter.tags" value="@adminPPTXMicroTrackerSurvey and @sanity"/>
+        <classes>
+            <class name="runners.RunCucumberTest"/>
+        </classes>
+    </test>
+    <test name="Admin PPTX Parallel Sanity Tests">
+        <parameter name="cucumber.filter.tags" value="@adminPPTXParallel and @sanity"/>
+        <classes>
+            <class name="runners.RunCucumberTest"/>
+        </classes>
+    </test>
+    <test name="Admin Switch Brand To SHG Sanity Tests">
+        <parameter name="cucumber.filter.tags" value="@adminSwitchBrandToSHG and @sanity"/>
+        <classes>
+            <class name="runners.RunCucumberTest"/>
+        </classes>
+    </test>
+    <test name="Admin Switch Brand To IC Sanity Tests">
+        <parameter name="cucumber.filter.tags" value="@adminSwitchBrandToIC and @sanity"/>
+        <classes>
+            <class name="runners.RunCucumberTest"/>
+        </classes>
+    </test>
+</suite>

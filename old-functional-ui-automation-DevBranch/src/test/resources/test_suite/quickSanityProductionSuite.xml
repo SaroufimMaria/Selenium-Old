@@ -1,0 +1,21 @@
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="Quick Sanity Production Test Suite" parallel="tests" thread-count="2">
+    <parameter name="environment" value="prod"/>
+    <parameter name="browser" value="chrome"/>
+    <parameter name="headless" value="false"/>
+    <parameter name="maximizedWindow" value="true"/>
+    <parameter name="implicitWait" value="500"/>
+    <parameter name="explicitWait" value="60"/>
+    <test name="Quick Sanity Testing Production">
+        <parameter name="cucumber.filter.tags" value="@quickSanity"/>
+        <classes>
+            <class name="runners.RunCucumberTest"/>
+        </classes>
+    </test>
+    <test name="Responder Sanity Testing Production">
+        <parameter name="cucumber.filter.tags" value="@responder and @sanity"/>
+        <classes>
+            <class name="runners.RunCucumberTest"/>
+        </classes>
+    </test>
+</suite>

@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="Regression Testing on Staging" parallel="tests" thread-count="1">
+    <parameter name="environment" value="web-qa"/>
+    <parameter name="browser" value="chrome"/>
+    <parameter name="headless" value="false"/>
+    <parameter name="maximizedWindow" value="true"/>
+    <parameter name="implicitWait" value="500"/>
+    <parameter name="explicitWait" value="60"/>
+    <test name="Regression Registration Review List">
+        <parameter name="cucumber.filter.tags" value="@regression and @RegistrationReviewList"/>
+        <classes>
+            <class name="runners.RunCucumberTest"/>
+        </classes>
+    </test>
+    <test name="Regression Admin Quant Subscription">
+        <parameter name="cucumber.filter.tags" value="@regression and @adminQuantSubscription"/>
+        <classes>
+            <class name="runners.RunCucumberTest"/>
+        </classes>
+    </test>
+    <test name="Regression Admin Qual Subscription">
+        <parameter name="cucumber.filter.tags" value="@regression and @AdminQualSubscription"/>
+        <classes>
+            <class name="runners.RunCucumberTest"/>
+        </classes>
+    </test>
+    <test name="Regression List Match">
+        <parameter name="cucumber.filter.tags" value="@regression and @listMatch"/>
+        <classes>
+            <class name="runners.RunCucumberTest"/>
+        </classes>
+    </test>
+    <test name="Regression End to End">
+        <parameter name="cucumber.filter.tags" value="@regression and @EndToEndICQuantSurveyAnswering"/>
+        <classes>
+            <class name="runners.RunCucumberTest"/>
+        </classes>
+    </test>
+    <test name="Quant Subscription Project Creation Regression">
+        <parameter name="cucumber.filter.tags" value="@regression and @quantSubscriber and @quantProjectCreation "/>
+        <classes>
+            <class name="runners.RunCucumberTest"/>
+        </classes>
+    </test>
+    <test name="Quant Subscription Project Archiving Regression">
+        <parameter name="cucumber.filter.tags" value="@regression and @quantSubscriber and @ArchiveQuantProject"/>
+        <classes>
+            <class name="runners.RunCucumberTest"/>
+        </classes>
+    </test>
+    <test name="Quant Subscription Survey Duplication Regression">
+        <parameter name="cucumber.filter.tags" value="@regression and @quantSubscriber and @duplicateQuantSurvey"/>
+        <classes>
+            <class name="runners.RunCucumberTest"/>
+        </classes>
+    </test>
+    <test name="Quant Subscription Moving Survey Between Projects Regression">
+        <parameter name="cucumber.filter.tags" value="@regression and @quantSubscriber and @moveQuantSurvey"/>
+        <classes>
+            <class name="runners.RunCucumberTest"/>
+        </classes>
+    </test>
+    <test name="Add and Edit Quant Project Budget Regression">
+        <parameter name="cucumber.filter.tags" value="@regression and @quantSubscriber and @editProjectBudget"/>
+        <classes>
+            <class name="runners.RunCucumberTest"/>
+        </classes>
+    </test>
+    <test name="Attributes Regression">
+        <parameter name="cucumber.filter.tags" value="@regression and @universalPanelAttributes"/>
+        <classes>
+            <class name="runners.RunCucumberTest"/>
+        </classes>
+    </test>
+    <test name="IC only registration Regression">
+        <parameter name="cucumber.filter.tags" value="@regression and @responder and @registration and @IConly"/>
+        <classes>
+            <class name="runners.RunCucumberTest"/>
+        </classes>
+    </test>
+    <test name="OS only registration Regression">
+        <parameter name="cucumber.filter.tags" value="@regression and @responder and @registration and @OSonly"/>
+        <classes>
+            <class name="runners.RunCucumberTest"/>
+        </classes>
+    </test>
+    <test name="Dual panelist IC main brand registration Regression">
+        <parameter name="cucumber.filter.tags" value="@regression and @responder and @registration and @dualBrand and @ICmain"/>
+        <classes>
+            <class name="runners.RunCucumberTest"/>
+        </classes>
+    </test>
+    <test name="Dual panelist OS main brand registration Regression">
+        <parameter name="cucumber.filter.tags" value="@regression and @responder and @registration and @dualBrand and @OSmain"/>
+        <classes>
+            <class name="runners.RunCucumberTest"/>
+        </classes>
+    </test>
+</suite>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="Full Sanity Testing">
+    <parameter name="environment" value="web-qa"/>
+    <parameter name="browser" value="chrome"/>
+    <parameter name="headless" value="false"/>
+    <parameter name="maximizedWindow" value="true"/>
+    <parameter name="implicitWait" value="10"/>
+    <parameter name="explicitWait" value="60"/>
+    <test name="Sanity Testing Production">
+        <parameter name="cucumber.filter.tags" value="@cleanup"/>
+        <classes>
+            <class name="runners.RunCucumberTest"/>
+        </classes>
+    </test>
+</suite>
